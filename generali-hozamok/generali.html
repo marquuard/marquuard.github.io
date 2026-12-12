@@ -894,7 +894,7 @@
 
       </div>
 
-      <!-- DMCA Védelem Lábléc: Beágyazott natív SVG, semmilyen AdBlocker nem tiltja -->
+      <!-- DMCA Védelem Lábléc: Beágyazott natív SVG -->
       <div class="dmca-footer-wrap">
         <a href="https://www.dmca.com/Protection/Status.aspx?ID=913f51b3-7e51-476e-aa0e-401367052aa5" title="DMCA.com Protection Status" class="dmca-badge-link" target="_blank" rel="noopener noreferrer">
           <svg class="dmca-badge-svg" viewBox="0 0 150 30" width="150" height="30" xmlns="http://www.w3.org/2000/svg">
@@ -927,6 +927,9 @@
   <button id="themeToggle" type="button" aria-label="Dark mode" title="Dark mode"></button>
 
   <script>
+    const GITHUB_OWNER = "marquuard";
+    const GITHUB_REPO = "marquuard.github.io";
+
     const JSONBIN_BIN_ID = "6aab1846ac6210605ad64a79"; 
     const JSONBIN_API_KEY = "$2a$10$.wAFrVJnX1moDh4euoeNHeKCtJcmocpcCp07W8Q1aXqirBfMKGslu"; 
 
@@ -987,7 +990,7 @@
         const res = await fetch(`https://api.jsonbin.io/v3/b/${JSONBIN_BIN_ID}/latest`, {
           headers: { "X-Master-Key": JSONBIN_API_KEY }
         });
-        if (!res.ok) throw new Error("Felhő letöltési hiba");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         return data.record || activeUnits;
       } catch (err) {
@@ -1014,7 +1017,7 @@
           body: JSON.stringify(newUnits)
         });
 
-        if (!res.ok) throw new Error("Felhő mentési hiba");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         activeUnits = newUnits;
       } catch (err) {
         alert("Hiba történt: " + err.message);
@@ -1486,16 +1489,8 @@
       if (!label) return;
 
       try {
-        const pathSegments = window.location.pathname.split("/").filter(Boolean);
-        let owner = window.location.hostname.split(".")[0];
-        let repo = pathSegments[0] || "generali-hozamok";
-
-        if (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") {
-          repo = "generali-hozamok";
-        }
-
-        const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/runs?status=success&per_page=1`);
-        if (!res.ok) throw new Error("API hiba");
+        const res = await fetch(`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/actions/runs?status=success&per_page=1`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
 
         if (data.workflow_runs && data.workflow_runs.length > 0) {
