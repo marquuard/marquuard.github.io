@@ -3,144 +3,144 @@
     "id": "penzpiaci-2016",
     "name": "Pénzpiaci 2016 eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/penzpiaci2016eszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 5.7,
-    "price": 1.46914
+    "date": "2026.12.11",
+    "ytd": 5.72,
+    "price": 1.46939
   },
   {
     "id": "hazai-kotveny",
     "name": "Hazai kötvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/hazaikotvenyeszkozalap.aspx",
-    "date": "2026.12.10",
+    "date": "2026.12.11",
     "ytd": 11.08,
-    "price": 1.40729
+    "price": 1.40734
   },
   {
     "id": "tallozo",
     "name": "Tallózó abszolút hozam eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/tallozoabszoluthozameszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 11.93,
-    "price": 2.1373
+    "date": "2026.12.11",
+    "ytd": 11.74,
+    "price": 2.13366
   },
   {
     "id": "vilagjaro-kotveny",
     "name": "Világjáró kötvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/vilagjarokotvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": -0.56,
-    "price": 1.43159
+    "date": "2026.12.11",
+    "ytd": -0.17,
+    "price": 1.43723
   },
   {
     "id": "horizont-15",
     "name": "Horizont 15+ vegyes eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/horizont15eszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 6.44,
-    "price": 2.14163
+    "date": "2026.12.11",
+    "ytd": 6.64,
+    "price": 2.14569
   },
   {
     "id": "horizont-10",
     "name": "Horizont 10+ vegyes eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/horizont10eszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 8.24,
-    "price": 1.87064
+    "date": "2026.12.11",
+    "ytd": 8.3,
+    "price": 1.87168
   },
   {
     "id": "horizont-5",
     "name": "Horizont 5+ vegyes eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/horizont5eszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 9.62,
-    "price": 1.64514
+    "date": "2026.12.11",
+    "ytd": 9.66,
+    "price": 1.64563
   },
   {
     "id": "hazai-reszveny",
     "name": "Hazai részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/hazaireszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 25.67,
-    "price": 3.91946
+    "date": "2026.12.11",
+    "ytd": 23.68,
+    "price": 3.85758
   },
   {
     "id": "fejlodo-vilag",
     "name": "Fejlődő világ részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/fejlodovilagreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 6.61,
-    "price": 1.98431
+    "date": "2026.12.11",
+    "ytd": 7.08,
+    "price": 1.99305
   },
   {
     "id": "fejlett-vilag",
     "name": "Fejlett világ részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/fejlettvilagreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 4.34,
-    "price": 2.56314
+    "date": "2026.12.11",
+    "ytd": 4.63,
+    "price": 2.57031
   },
   {
     "id": "vilagmarkak",
     "name": "Világmárkák részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/vilagmarkakreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 7.55,
-    "price": 2.50054
+    "date": "2026.12.11",
+    "ytd": 7.94,
+    "price": 2.50965
   },
   {
     "id": "innovacio",
     "name": "Innováció részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/innovacioreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 8.42,
-    "price": 2.9363
+    "date": "2026.12.11",
+    "ytd": 9.88,
+    "price": 2.97588
   },
   {
     "id": "fenntarthato",
     "name": "Fenntartható Világ részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/fenntarthatovilagreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 4.98,
-    "price": 1.50751
+    "date": "2026.12.11",
+    "ytd": 4.93,
+    "price": 1.50666
   },
   {
     "id": "tudatos-fejlett",
     "name": "Tudatos fejlett piac részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/tudatosfejlettpiacreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 1.67,
-    "price": 1.02205
+    "date": "2026.12.11",
+    "ytd": 2.59,
+    "price": 1.03131
   },
   {
     "id": "tavlat-fejlodo",
     "name": "TávLat fejlődő piac részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/tavlatfejlodopiacreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
-    "ytd": 7.23,
-    "price": 1.0902
+    "date": "2026.12.11",
+    "ytd": 7.94,
+    "price": 1.09743
   },
   {
     "id": "kotveny-2027m",
     "name": "Kötvény 2027/M árfolyamvédett eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/kotveny2027meszkozalap.aspx",
-    "date": "2026.12.10",
+    "date": "2026.12.11",
     "ytd": null,
-    "price": 1.0362
+    "price": 1.0355
   },
   {
     "id": "magyar-piac",
     "name": "Magyar piac részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/magyarpiacreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
+    "date": "2026.12.11",
     "ytd": null,
-    "price": 1.05446
+    "price": 1.03973
   },
   {
     "id": "nemzetkozi-markak",
     "name": "Nemzetközi márkák részvény eszközalap",
     "url": "https://www.generali.hu/ugyfelszolgalat/informaciok/befektetesek/eszkozalapjaink/nemzetkozimarkakpiacreszvenyeszkozalap.aspx",
-    "date": "2026.12.10",
+    "date": "2026.12.11",
     "ytd": null,
-    "price": 1.09052
+    "price": 1.09439
   }
 ]
